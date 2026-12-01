@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "variableWD"
+version = "1.0.0"
+description = "Automated Python pipeline for TESS time-series analysis of pulsating ZZ Ceti white dwarfs"
+authors = [{name = "Piper C. Spraker"}]
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "numpy", "scipy", "matplotlib", "astropy", "astroquery",
+    "lightkurve", "pywhiten", "WDPhotTools", "multiprocess", "tqdm",
+]
+
+[tool.setuptools]
+packages = ["variableWD"]

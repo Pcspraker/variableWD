@@ -1,0 +1,10 @@
+numpy
+scipy
+matplotlib
+astropy
+astroquery
+lightkurve
+pywhiten
+WDPhotTools
+multiprocess
+tqdm
