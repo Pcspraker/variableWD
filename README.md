@@ -39,7 +39,7 @@ Applied to a pilot sample of 81 white dwarfs, the pipeline detected pulsations i
 Requires Python 3.9 or later.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/variableWD.git
+git clone https://github.com/Pcspraker/variableWD.git
 cd variableWD
 pip install -e .
 ```
